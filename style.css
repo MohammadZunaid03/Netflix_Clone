@@ -1,0 +1,283 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url(Assets/Photos/background.jpg);
+    background-position: center center;
+    background-size: max(1200px,100vw);
+    background-repeat: no-repeat;
+    height: 70vh;
+    position: relative;
+}
+.main .box{
+    height: 80vh;
+    width: 100%;
+    opacity: 0.69;
+    background-color: black;
+    top: 0%;
+    position: absolute;
+}
+nav{
+    max-width: 60vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+}
+nav img{
+    color: red;
+    width: 114px;
+    position: relative;
+    z-index: 10;
+}
+nav button{
+    position: relative;
+    z-index: 10;
+}
+.hero{
+    font-family: 'Martel Sans',sans-serif;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 30px;
+}
+
+.mail:hover{
+    border-color: rgb(198, 5, 5);
+}
+.hero> :nth-child(1){ /* > for imidiate child*/
+    font-weight: 800;
+    font-size: 35px;
+    text-align: center;
+}
+.hero> :nth-child(2){
+    font-weight: 300;
+    font-size: 22px;
+    text-align: center;
+}
+.hero> :nth-child(3){
+    font-weight: 300;
+    font-size: 18px;
+    text-align: center;
+}
+.separation{
+    height: 200px;
+    color: gray;
+}
+.twobtn{
+    display: flex;
+    gap: 10px;
+
+}
+.btn{
+    padding: 3px 8px;
+    font-weight: 400;
+    color: white;
+    background-color: rgba(248, 243, 243, 0.021);
+    border-radius: 4px;
+    border: 1px solid white;
+    cursor: pointer;
+}
+.btn-red{
+    background-color: red;
+    color:white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+}
+.btn-red-sm{
+    background-color: red;
+    color:white;
+}
+.hero-buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:16px;
+}
+.btn-red-sm:hover{
+    color: red;
+    background-color: rgba(31, 24, 24, 0.725);
+}
+.btn-red:hover{
+    color: red;
+    background-color: rgba(31, 24, 24, 0.725);
+}
+.main input{
+    padding: 7px 101px 8px 14px;
+    font-weight: 900;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+}
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+@media screen and (max-width:1100px){
+    .first{
+        flex-wrap: wrap;
+    }
+    .first{
+        margin-top: 75px;
+    }
+    .second img{
+        margin-bottom: 30px;
+    }
+    .second{
+        margin-bottom: 75px;
+        margin-top: 15px;
+    }
+}
+.secImg {
+    position: relative;
+}
+
+.secImg img {
+    width: 425px;
+    position: relative;
+    z-index: 10;
+}
+
+.secImg video {
+    position: absolute;
+    top: 51px;
+    right: 1px;
+    width: 368px;
+}
+.faq
+{
+    background: black;
+    color: white;
+    padding: 32px;
+}
+.faq h2{
+    text-align: center;
+    color: red;
+    font-size: 25px;
+}
+
+.faqbox{
+    display: flex;      
+    justify-content: space-between;
+    background-color: grey;
+    padding: 20px;
+    max-width: 60vw;
+    margin: 20px auto;
+    cursor: pointer;
+}
+.faqbox:hover{
+    color: red;
+    background-color: rgb(31, 24, 24);
+    transition: 0.5s;
+    transform: scale(1.03);
+}
+
+.faqbox:hover svg path{
+    stroke: white;
+}
+.faqbox:active svg path{
+    stroke: red;
+}
+
+.zoom{
+    transition: transform 0.311s;
+}
+
+.zoom:hover{
+    transform: scale(0.92);
+    cursor: pointer;
+}
+.hc:hover{
+    color: rgb(220, 6, 6);
+    cursor: pointer;
+    transition: 1.1s;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-left: 16vw;
+    
+}
+
+@media screen and (max-width:1100px){
+    .footer{
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        margin-left: 20vw;
+        gap: 10px;
+    }
+    .hero> :nth-child(1){ /* > for imidiate child*/
+    font-weight: 800;
+    font-size: 22px;
+    text-align: center;
+}
+.hero> :nth-child(2){
+    font-weight: 300;
+    font-size: 15px;
+    text-align: center;
+}
+.hero> :nth-child(3){
+    font-weight: 300;
+    font-size: 12px;
+    text-align: center;
+}
+nav{
+    max-width: 90vw;
+}   
+.hero-buttons{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:16px;
+}
+}
+
+.footer-item{
+    display: flex;
+    flex-direction:column ;
+    gap: 15px;
+}
+.cc{
+    color: white;
+}
+.cc:hover{
+     color: rgb(220, 6, 6);
+}
+@media (max-width: 400px) {
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    * {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    .secImg video {
+    position: absolute;
+    top: 34px;
+    right: 5px;
+    width: 232px;
+}
+}
